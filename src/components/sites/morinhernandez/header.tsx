@@ -114,7 +114,7 @@ export function Header() {
                   <Link
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
-                    className="flex items-center gap-1.5 py-3 hover:text-gold aria-[current=page]:text-gold"
+                    className="flex items-center gap-1.5 py-3 hover:text-gold-dark aria-[current=page]:text-gold-dark"
                   >
                     {item.text}
                     {"sub" in item && (
@@ -127,7 +127,7 @@ export function Header() {
                     <ul className="invisible absolute top-full left-0 z-50 w-60 bg-white py-2 opacity-0 shadow-lg transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                       {item.sub.map((s) => (
                         <li key={s.href}>
-                          <Link href={s.href} className="block px-5 py-2.5 text-[14px] hover:bg-[#f4f6f8] hover:text-gold">
+                          <Link href={s.href} className="block px-5 py-2.5 text-[14px] hover:bg-[#f4f6f8] hover:text-gold-dark">
                             {s.text}
                           </Link>
                         </li>

@@ -1,4 +1,5 @@
 import { ElementorTree } from "@/components/elementor/render"
+import { BlogBrowser } from "@/components/sites/morinhernandez/blog-browser"
 import { PostGrid } from "@/components/sites/morinhernandez/post-grid"
 import { getPage, pageCount, posts, POSTS_PER_PAGE } from "@/lib/content"
 import type { ContainerNode, ENode, WidgetNode } from "@/types/content"
@@ -39,7 +40,9 @@ export function BlogPage({ page }: { page: number }) {
   return (
     <>
       <ElementorTree tree={[hero]} css={blog.css} hero />
-      <PostGrid items={items} page={page} pages={pageCount(posts.length)} base="/blog/" />
+      <BlogBrowser>
+        <PostGrid items={items} page={page} pages={pageCount(posts.length)} base="/blog/" />
+      </BlogBrowser>
       <CtaBand
         title="¿Necesita asesoramiento legal?"
         text="Cada caso es distinto. Cuéntenos su situación para estudiar las opciones legales disponibles."

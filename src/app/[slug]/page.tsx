@@ -2,9 +2,11 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 
 import { ElementorTree } from "@/components/elementor/render"
+import { ServiceExtras } from "@/components/sites/morinhernandez/service-extras"
 import { PostView } from "@/components/sites/morinhernandez/post-view"
 import { ELEMENTOR_SLUGS, getLegalHtml, getPage, getPost, LEGAL, type LegalSlug, posts } from "@/lib/content"
 import { rebase } from "@/lib/html"
+import { AREAS } from "@/lib/novedades"
 import { pageMeta } from "@/lib/seo"
 
 export const dynamicParams = false
@@ -41,6 +43,16 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params
   if (isElementor(slug)) {
     const p = getPage(slug)
+    if (AREAS[slug]) {
+      // Páginas de servicio: preguntas frecuentes y WhatsApp antes de la banda final de contacto.
+      return (
+        <>
+          <ElementorTree tree={p.tree.slice(0, -1)} css={p.css} hero />
+          <ServiceExtras slug={slug} />
+          <ElementorTree tree={p.tree.slice(-1)} css="" />
+        </>
+      )
+    }
     return <ElementorTree tree={p.tree} css={p.css} hero />
   }
   if (isLegal(slug)) {

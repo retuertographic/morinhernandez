@@ -11,7 +11,7 @@ export function WhatsappFloat() {
         target="_blank"
         rel="noopener"
         aria-label={`Escribir por WhatsApp al ${FIRM.mobile}`}
-        className="fixed right-4 bottom-4 z-50 grid size-[60px] place-items-center rounded-full bg-[#25d366] text-white shadow-[0_4px_14px_rgba(0,0,0,0.25)] transition-transform hover:scale-105"
+        className="fixed right-4 bottom-4 z-50 hidden md:grid size-[60px] place-items-center rounded-full bg-[#25d366] text-white shadow-[0_4px_14px_rgba(0,0,0,0.25)] transition-transform hover:scale-105"
       >
         <svg viewBox="0 0 32 32" className="size-8" aria-hidden="true">
           <path

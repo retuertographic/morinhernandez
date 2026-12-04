@@ -7,6 +7,7 @@ import { Lato, Playfair_Display, Roboto } from "next/font/google"
 import { firmSchema, JsonLd } from "@/components/json-ld"
 import { Footer } from "@/components/sites/morinhernandez/footer"
 import { Header } from "@/components/sites/morinhernandez/header"
+import { MobileBar } from "@/components/sites/morinhernandez/mobile-bar"
 import { WhatsappFloat } from "@/components/sites/morinhernandez/whatsapp-float"
 import { FIRM, SITE_URL } from "@/lib/site"
 
@@ -54,11 +55,12 @@ const contrastCss = (() => {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es" className={`${playfair.variable} ${lato.variable} ${roboto.variable}`}>
-      <body>
+      <body className="pb-14 md:pb-0">
         <Header />
         <main id="contenido">{children}</main>
         <Footer />
         <WhatsappFloat />
+        <MobileBar />
         <JsonLd data={firmSchema} />
         {contrastCss && <style id="contrast-fix" dangerouslySetInnerHTML={{ __html: contrastCss }} />}
       </body>

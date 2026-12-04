@@ -1,12 +1,14 @@
 import Link from "next/link"
 
 import { breadcrumb, JsonLd } from "@/components/json-ld"
+import { WaIcon } from "@/components/sites/morinhernandez/wa-icon"
 import { CtaBand } from "@/components/sites/morinhernandez/blog-page"
 import { Social } from "@/components/sites/morinhernandez/header"
 import { getCategory, getPostHtml, imageSize, posts } from "@/lib/content"
 import { rebase } from "@/lib/html"
 import { srcSet } from "@/lib/images"
-import { absolute, FIRM, withBase } from "@/lib/site"
+import { messageFor } from "@/lib/novedades"
+import { absolute, FIRM, whatsappLink, withBase } from "@/lib/site"
 import type { Post } from "@/types/content"
 
 function formatDate(iso: string) {
@@ -57,7 +59,22 @@ export function PostView({ post }: { post: Post }) {
         </p>
       </header>
       <div className="mx-auto grid max-w-[1180px] gap-12 px-5 py-14 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-16">
-        <div className="prose-mh" dangerouslySetInnerHTML={{ __html: rebase(getPostHtml(post.slug)) }} />
+        <div>
+          <div className="prose-mh" dangerouslySetInnerHTML={{ __html: rebase(getPostHtml(post.slug)) }} />
+          {/* Novedad: consulta por WhatsApp con el artículo ya citado en el mensaje. */}
+          <div className="mt-10 flex flex-col items-start gap-4 rounded-lg border border-[#e2d9c3] bg-[#f5f1e8] p-6 sm:flex-row sm:items-center sm:justify-between">
+            <p className="font-lato text-[17px] font-bold text-navy">¿Le ha pasado algo parecido? Cuéntenos su caso.</p>
+            <a
+              href={whatsappLink(messageFor(`/${post.slug}/`, post.title))}
+              target="_blank"
+              rel="noopener"
+              className="flex min-h-12 flex-none items-center gap-2 rounded bg-[#25d366] px-5 py-3 font-lato text-[15px] font-bold text-[#0b3d1f] hover:brightness-105"
+            >
+              <WaIcon />
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
         <aside className="flex flex-col gap-8" aria-label="Más artículos">
           {related.map((p) => (
             <article key={p.slug} className="rounded-[3px] bg-white shadow-[0_0_10px_rgba(0,0,0,0.15)]">

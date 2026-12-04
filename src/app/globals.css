@@ -38,8 +38,11 @@ body {
   line-height: 1.7em;
   font-size: 14px;
 }
-a {
-  color: inherit;
+/* En la capa base para que las utilidades de Tailwind (text-*) puedan cambiar el color de los enlaces. */
+@layer base {
+  a {
+    color: inherit;
+  }
 }
 :focus-visible {
   outline: 2px solid var(--gold);
