@@ -1,0 +1,256 @@
+{
+ "/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [
+   [
+    "div.swiper-slide.swiper-slide-next",
+    390
+   ],
+   [
+    "figure.swiper-slide-inner",
+    390
+   ],
+   [
+    "img.swiper-slide-image.swiper-lazy",
+    328
+   ],
+   [
+    "div.swiper-slide",
+    780
+   ],
+   [
+    "figure.swiper-slide-inner",
+    780
+   ],
+   [
+    "img.swiper-slide-image.swiper-lazy",
+    732
+   ],
+   [
+    "div.swiper-lazy-preloader",
+    614
+   ],
+   [
+    "div.swiper-slide",
+    1170
+   ],
+   [
+    "figure.swiper-slide-inner",
+    1170
+   ],
+   [
+    "img.swiper-slide-image.swiper-lazy",
+    1149
+   ]
+  ],
+  "tiny": [
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Aviso Legal"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Privacidad"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Cookies"
+   ]
+  ],
+  "taps": [
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#"
+  ]
+ },
+ "/abogado-penalista-en-tenerife/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Aviso Legal"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Privacidad"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Cookies"
+   ]
+  ],
+  "taps": [
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#",
+   "#"
+  ]
+ },
+ "/blog/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Aviso Legal"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Privacidad"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Cookies"
+   ]
+  ],
+  "taps": [
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a.page-numbers",
+    "10×20",
+    "Página2"
+   ],
+   [
+    "a.page-numbers",
+    "10×20",
+    "Página3"
+   ],
+   [
+    "a.page-numbers",
+    "19×20",
+    "Página49"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#"
+  ]
+ },
+ "/contacto/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Aviso Legal"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Privacidad"
+   ],
+   [
+    "span.e-n-menu-title-text",
+    "9px",
+    "Política de Cookies"
+   ]
+  ],
+  "taps": [
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ],
+   [
+    "a",
+    "28×18",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "#",
+   "#"
+  ]
+ }
+}

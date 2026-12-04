@@ -1,0 +1,62 @@
+{
+ "/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [
+   [
+    "a.sr-only.focus:not-sr-only",
+    "1×1",
+    "Saltar al contenido"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/abogado-penalista-en-tenerife/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [
+   [
+    "a.sr-only.focus:not-sr-only",
+    "1×1",
+    "Saltar al contenido"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/blog/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [
+   [
+    "a.sr-only.focus:not-sr-only",
+    "1×1",
+    "Saltar al contenido"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ },
+ "/contacto/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [
+   [
+    "a.sr-only.focus:not-sr-only",
+    "1×1",
+    "Saltar al contenido"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": []
+ }
+}

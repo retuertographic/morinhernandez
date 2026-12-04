@@ -1,0 +1,4 @@
+/ aria-allowed-role(minor,3) color-contrast(serious,22) landmark-contentinfo-is-top-level(moderate,1) landmark-no-duplicate-contentinfo(moderate,1) landmark-unique(moderate,2) region(moderate,109)
+/abogado-penalista-en-tenerife/ color-contrast(serious,5) landmark-contentinfo-is-top-level(moderate,1) landmark-no-duplicate-contentinfo(moderate,1) landmark-unique(moderate,2) region(moderate,10)
+/blog/ aria-allowed-role(minor,9) color-contrast(serious,15) heading-order(moderate,1) landmark-contentinfo-is-top-level(moderate,1) landmark-no-duplicate-contentinfo(moderate,1) landmark-unique(moderate,2) region(moderate,29)
+/contacto/ color-contrast(serious,4) landmark-contentinfo-is-top-level(moderate,1) landmark-no-duplicate-contentinfo(moderate,1) landmark-unique(moderate,2) region(moderate,12)

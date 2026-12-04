@@ -1,0 +1,253 @@
+{
+  "cliente": {
+    "nombre": "Morín Hernández Abogados",
+    "dominio": "morinhernandezabogados.es",
+    "logo": "assets/cliente-logo.png"
+  },
+  "fecha": "Diciembre 2026",
+  "titulo": [
+    "De la web actual",
+    "a la nueva Morín Hernández"
+  ],
+  "lead": "Tres estados en un mismo informe: cómo está hoy morinhernandezabogados.es, cómo queda después de optimizarla y qué herramientas nuevas se han incorporado para que más visitas se conviertan en consultas.",
+  "estados_portada": [
+    "morinhernandezabogados.es",
+    "velocidad, accesibilidad, móvil, buscadores",
+    "WhatsApp por área, barra móvil, buscador, FAQ"
+  ],
+  "portada": {
+    "escritorio": "assets/nueva-inicio-desk.jpg",
+    "url": "Morín Hernández Abogados · /",
+    "movil": "assets/nueva-inicio-mob.jpg"
+  },
+  "resumen": {
+    "titulo": "Tres estados de una misma web",
+    "intro": "La web actual transmite bien la imagen del despacho, pero pesa mucho y tiene fallos de lectura y de móvil. La nueva versión <b>mantiene su diseño, sus textos y sus 436 artículos</b>, la hace más rápida y accesible, y añade <b>caminos directos para pedir una consulta</b>.",
+    "actual": [
+      "15 páginas, 436 artículos y 140 páginas de categoría.",
+      "En móvil el contenido principal tarda 1,0–1,8 s.",
+      "235 incidencias de accesibilidad en 4 páginas medidas.",
+      "Enlaces legales a 9 px y botones que no llevan a ninguna parte.",
+      "Herramientas de terceros y cookies nada más entrar."
+    ],
+    "optimizada": [
+      "Las mismas páginas, textos y direcciones.",
+      "Contenido principal en móvil en 0,6 s.",
+      "Peso medio por página −63 %; peticiones −55 %.",
+      "0 incidencias de accesibilidad (axe-core).",
+      "Ningún servicio externo ni cookie al entrar."
+    ],
+    "novedades": [
+      "WhatsApp con el mensaje ya escrito según el área.",
+      "Barra fija en móvil: Llamar, WhatsApp y Pedir cita.",
+      "Buscador del blog con filtros por área.",
+      "24 preguntas frecuentes en las 6 áreas de práctica."
+    ],
+    "kpis": [
+      {
+        "valor": "2,4×",
+        "texto": "más rápida en móvil en mostrar el contenido principal"
+      },
+      {
+        "valor": "−63 %",
+        "texto": "de peso medio en las páginas medidas"
+      },
+      {
+        "valor": "235 → 0",
+        "texto": "incidencias de accesibilidad (axe-core)"
+      },
+      {
+        "valor": "24",
+        "texto": "preguntas frecuentes y WhatsApp en cada área",
+        "novedad": true
+      }
+    ],
+    "nota_medicion": "Mediciones de laboratorio con Chromium el 4 de diciembre de 2026 sobre inicio, abogado penalista, blog y contacto: escritorio 1440×900 y móvil 390×844 con red 4G (150 ms, 10 Mbit/s) y CPU ×4 más lenta; mediana de tres pases. La web nueva se midió ya publicada, con las novedades incluidas."
+  },
+  "comparativas": [
+    {
+      "titulo": "Técnica: velocidad, accesibilidad y buscadores",
+      "filas": [
+        [
+          "Velocidad en móvil (LCP: tiempo hasta ver el contenido principal)",
+          "1,0–1,8 s",
+          "0,6 s en las cuatro páginas",
+          "—"
+        ],
+        [
+          "Peso de la página",
+          "0,7–2,6 MB; la portada carga 1,9 MB solo en imágenes",
+          "0,34–0,60 MB: imágenes WebP al ancho de cada pantalla",
+          "—"
+        ],
+        [
+          "Accesibilidad (axe-core)",
+          "235 incidencias; 46 textos con poco contraste",
+          "0 incidencias, con los colores de la marca",
+          "0 incidencias también en los bloques nuevos"
+        ],
+        [
+          "Servicios externos al entrar",
+          "Google Tag Manager, Metricool y reseñas externas; hasta 6 cookies",
+          "Ninguno; el mapa se carga al pulsar «Ver mapa»",
+          "—"
+        ],
+        [
+          "Buscadores",
+          "Ficha de organización genérica",
+          "Ficha de despacho jurídico con dirección y horario, y llms.txt",
+          "Preguntas frecuentes marcadas para Google en cada área"
+        ]
+      ]
+    },
+    {
+      "titulo": "Móvil y contacto",
+      "filas": [
+        [
+          "Lectura en móvil",
+          "Enlaces legales a 9 px; 4–7 zonas táctiles pequeñas por página",
+          "Ningún texto por debajo de 12 px",
+          "—"
+        ],
+        [
+          "Botones de contacto",
+          "2–3 botones por página que apuntan a «#»",
+          "Todos llevan a contacto",
+          "Barra fija en móvil: Llamar, WhatsApp y Pedir cita"
+        ],
+        [
+          "WhatsApp",
+          "Botón flotante genérico",
+          "—",
+          "Mensaje ya escrito según el área o el artículo que se lee"
+        ],
+        [
+          "Blog",
+          "436 artículos sin buscador",
+          "Tarjetas sin hueco gris bajo la imagen",
+          "Buscador y filtros por área de práctica"
+        ],
+        [
+          "Dudas habituales",
+          "Sin preguntas frecuentes",
+          "—",
+          "4 preguntas frecuentes en cada una de las 6 áreas"
+        ]
+      ],
+      "nota": "«—» indica que en ese estado no hay cambio respecto al anterior."
+    }
+  ],
+  "metricas": {
+    "original": "../metricas/original.json",
+    "optimizada": "../metricas/publicada.json",
+    "paginas": [
+      {
+        "nombre": "Inicio",
+        "ruta_original": "/",
+        "ruta_nueva": "/"
+      },
+      {
+        "nombre": "Abogado penalista",
+        "ruta_original": "/abogado-penalista-en-tenerife/",
+        "ruta_nueva": "/abogado-penalista-en-tenerife/"
+      },
+      {
+        "nombre": "Blog",
+        "ruta_original": "/blog/",
+        "ruta_nueva": "/blog/"
+      },
+      {
+        "nombre": "Contacto",
+        "ruta_original": "/contacto/",
+        "ruta_nueva": "/contacto/"
+      }
+    ],
+    "tarjetas": [
+      {
+        "titulo": "Imágenes a medida",
+        "texto": "Cada foto se sirve en WebP al ancho que pide la pantalla; la portada se precarga."
+      },
+      {
+        "titulo": "Sin peso de terceros",
+        "texto": "Fuera las herramientas externas al entrar; el mapa aparece solo si se pide."
+      },
+      {
+        "titulo": "Legible para todos",
+        "texto": "Contraste corregido con los colores de la marca y textos a tamaño legible."
+      }
+    ]
+  },
+  "hallazgos": [
+    {
+      "img": "assets/hall-contraste-inicio-desk.jpg",
+      "url": "morinhernandezabogados.es",
+      "texto": "<b>Textos que cuestan leer.</b> Dorado claro sobre blanco: 46 textos sin el contraste mínimo en 4 páginas."
+    },
+    {
+      "img": "assets/hall-tarjeta-blog-desk.jpg",
+      "url": "morinhernandezabogados.es/blog",
+      "texto": "<b>Hueco gris en las tarjetas.</b> La imagen no llena su espacio y deja una franja vacía."
+    },
+    {
+      "img": "assets/hall-legales-inicio-desk.jpg",
+      "url": "morinhernandezabogados.es",
+      "texto": "<b>Enlaces legales a 9 px.</b> Aviso legal, privacidad y cookies, casi ilegibles en móvil."
+    },
+    {
+      "img": "assets/actual-inicio-desk.jpg",
+      "url": "morinhernandezabogados.es",
+      "texto": "<b>Portada pesada.</b> 2,6 MB en escritorio y 1 MB en móvil; el contenido tarda hasta 1,8 s en móvil."
+    }
+  ],
+  "novedades": [
+    {
+      "titulo": "Consultas directas por WhatsApp",
+      "capturas": [
+        {
+          "img": "assets/nov-faq-desk.jpg",
+          "url": "/abogado-penalista-en-tenerife",
+          "texto": "<b>Preguntas frecuentes y WhatsApp por área.</b> Cuatro dudas habituales y un botón con el mensaje del área."
+        },
+        {
+          "img": "assets/nov-post-desk.jpg",
+          "url": "/pension-viudedad-menos-un-ano-casados",
+          "texto": "<b>Consulta desde cada artículo.</b> El mensaje cita el artículo que la persona está leyendo."
+        }
+      ],
+      "destacado": {
+        "titulo": "Cómo llega una consulta.",
+        "texto": "Al pulsar «Hablar con un penalista por WhatsApp», el despacho recibe un mensaje ya redactado:",
+        "mensaje": "Hola, les escribo desde la web de Morín Hernández Abogados. Necesito asesoramiento penal (citación, denuncia o procedimiento). Les cuento:"
+      }
+    },
+    {
+      "titulo": "Móvil y blog",
+      "capturas": [
+        {
+          "img": "assets/nov-movil.jpg",
+          "url": "/abogado-laboral-en-tenerife",
+          "texto": "<b>Barra fija en móvil.</b> Llamar, WhatsApp y Pedir cita siempre a mano; preguntas frecuentes en cada área."
+        },
+        {
+          "img": "assets/nov-blog-desk.jpg",
+          "url": "/blog",
+          "texto": "<b>Buscador del blog.</b> «despido» + Laboral: 16 artículos al momento, entre 436."
+        }
+      ],
+      "columnas": [
+        {
+          "titulo": "Mismo estilo",
+          "texto": "Todo integrado en los colores y tipografías del despacho."
+        },
+        {
+          "titulo": "El tono de cada página",
+          "texto": "Cada mensaje habla como la página desde la que se envía."
+        },
+        {
+          "titulo": "Sin formularios nuevos",
+          "texto": "Las consultas llegan al WhatsApp y al teléfono de siempre."
+        }
+      ]
+    }
+  ]
+}
