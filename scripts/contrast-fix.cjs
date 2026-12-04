@@ -59,6 +59,6 @@ const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m);
   }
   await b.close()
   const out = path.join(__dirname, "..", "src", "data", "contrast.css")
-  fs.writeFileSync(out, `/* Generado por scripts/contrast-fix.cjs: textos con contraste insuficiente en la web original. */\n${[...rules.values()].join("\n")}\n`)
+  fs.writeFileSync(out, `/* Generado por scripts/contrast-fix.cjs: textos con contraste insuficiente en la web original. */\n${[...rules.values()].join("\n").replace(/href\$="([^"]*?)\/?"/g, (_, h) => `href*="${h}"`)}\n`)
   console.log(`${rules.size} reglas de contraste en src/data/contrast.css`)
 })()

@@ -18,7 +18,7 @@ export function ImageCarousel({ images }: { images: Slide[] }) {
   }
   return (
     <div className="e-carousel relative" role="region" aria-roledescription="carrusel" aria-label="Fotos del despacho">
-      <div ref={track} tabIndex={0} className="flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-smooth px-1 [scrollbar-width:none]">
+      <div ref={track} tabIndex={0} className="flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-smooth scroll-px-1 px-1 [scrollbar-width:none]">
         {images.map((im, i) => (
           // eslint-disable-next-line @next/next/no-img-element
           <img

@@ -1,3 +1,4 @@
+import { MapFacade } from "./map-facade"
 import Link from "next/link"
 import type { ReactNode } from "react"
 
@@ -21,7 +22,7 @@ function hideClass(n: ENode): string {
 export function SmartLink({ href, className, children, label }: { href: string; className?: string; children: ReactNode; label?: string }) {
   if (href.startsWith("/") && !href.startsWith("//")) {
     return (
-      <Link href={href} className={className} aria-label={label}>
+      <Link prefetch={false} href={href} className={className} aria-label={label}>
         {children}
       </Link>
     )
@@ -185,13 +186,7 @@ function Widget({ n }: { n: WidgetNode }) {
       )
     case "google_maps":
       return (
-        <iframe
-          title={n.q || "Mapa"}
-          src={n.src}
-          loading="lazy"
-          className="block h-[400px] w-full border-0"
-          referrerPolicy="no-referrer-when-downgrade"
-        />
+        <MapFacade title={n.q || "Mapa"} src={n.src || ""} />
       )
     case "social-icons":
       return (

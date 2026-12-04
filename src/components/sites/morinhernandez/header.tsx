@@ -103,7 +103,7 @@ export function Header() {
       {/* Navegación */}
       <div className="bg-white shadow-[0_2px_8px_rgba(0,0,0,0.06)]">
         <div className="mx-auto flex h-[88px] max-w-[1300px] items-center justify-between px-5 md:h-[130px] md:px-[50px]">
-          <Link href="/" aria-label="Morín Hernández Abogados, inicio" className="block w-[200px] md:w-[340px] xl:w-[515px]">
+          <Link prefetch={false} href="/" aria-label="Morín Hernández Abogados, inicio" className="block w-[200px] md:w-[340px] xl:w-[515px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={withBase(LOGO)} srcSet={`${withBase(LOGO.replace(".webp", "-480w.webp"))} 480w, ${withBase(LOGO.replace(".webp", "-800w.webp"))} 800w, ${withBase(LOGO)} 1200w`} sizes="(max-width: 767px) 200px, (max-width: 1279px) 340px, 515px" alt="Morín Hernández Abogados · Asesores · Consultores" width={1024} height={173} className="h-auto w-full" fetchPriority="high" />
           </Link>
@@ -111,7 +111,7 @@ export function Header() {
             <ul className="flex items-center gap-[30px] text-[15px] text-navy">
               {NAV.map((item) => (
                 <li key={item.href} className="group relative">
-                  <Link
+                  <Link prefetch={false}
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
                     className="flex items-center gap-1.5 py-3 hover:text-gold-dark aria-[current=page]:text-gold-dark"
@@ -127,7 +127,7 @@ export function Header() {
                     <ul className="invisible absolute top-full left-0 z-50 w-60 bg-white py-2 opacity-0 shadow-lg transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                       {item.sub.map((s) => (
                         <li key={s.href}>
-                          <Link href={s.href} className="block px-5 py-2.5 text-[14px] hover:bg-[#f4f6f8] hover:text-gold-dark">
+                          <Link prefetch={false} href={s.href} className="block px-5 py-2.5 text-[14px] hover:bg-[#f4f6f8] hover:text-gold-dark">
                             {s.text}
                           </Link>
                         </li>
@@ -137,7 +137,7 @@ export function Header() {
                 </li>
               ))}
               <li>
-                <Link href="/contacto/" className="ml-2 flex items-center gap-2 bg-gold px-10 py-3.5 text-[15px] font-medium text-navy hover:brightness-105">
+                <Link prefetch={false} href="/contacto/" className="ml-2 flex items-center gap-2 bg-gold px-10 py-3.5 text-[15px] font-medium text-navy hover:brightness-105">
                   Contacto
                   <svg viewBox="0 0 448 512" className="size-3" aria-hidden="true">
                     <path fill="currentColor" d="M190.5 66.9l22.2-22.2a23.9 23.9 0 0133.9 0L441 239a23.9 23.9 0 010 33.9L246.6 467.3a23.9 23.9 0 01-33.9 0l-22.2-22.2a24 24 0 01.4-34.3L311.4 296H24c-13.3 0-24-10.7-24-24v-32c0-13.3 10.7-24 24-24h287.4L190.9 101.2c-9.8-9.3-10-24.8-.4-34.3z" />
@@ -168,14 +168,14 @@ export function Header() {
             <ul className="px-5 py-3 text-[16px] text-navy">
               {NAV.map((item) => (
                 <li key={item.href} className="border-b border-[#eef1f4] last:border-0">
-                  <Link href={item.href} className="block py-3.5" aria-current={isActive(item.href) ? "page" : undefined}>
+                  <Link prefetch={false} href={item.href} className="block py-3.5" aria-current={isActive(item.href) ? "page" : undefined}>
                     {item.text}
                   </Link>
                   {"sub" in item && (
                     <ul className="pb-2 pl-4 text-[15px]">
                       {item.sub.map((s) => (
                         <li key={s.href}>
-                          <Link href={s.href} className="block py-2.5 text-[#33506a]">
+                          <Link prefetch={false} href={s.href} className="block py-2.5 text-[#33506a]">
                             {s.text}
                           </Link>
                         </li>
@@ -185,7 +185,7 @@ export function Header() {
                 </li>
               ))}
               <li className="pt-3">
-                <Link href="/contacto/" className="block bg-gold py-3.5 text-center font-medium text-navy">
+                <Link prefetch={false} href="/contacto/" className="block bg-gold py-3.5 text-center font-medium text-navy">
                   Contacto
                 </Link>
               </li>

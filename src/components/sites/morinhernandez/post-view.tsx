@@ -50,7 +50,7 @@ export function PostView({ post }: { post: Post }) {
           {cats.length > 0 && <span className="h-4 w-px bg-white/50" aria-hidden="true" />}
           {cats.map((c, i) => (
             <span key={c.path}>
-              <Link href={`/category/${c.path}/`} className="hover:text-gold">
+              <Link prefetch={false} href={`/category/${c.path}/`} className="hover:text-gold">
                 {c.name}
               </Link>
               {i < cats.length - 1 && ","}
@@ -80,12 +80,12 @@ export function PostView({ post }: { post: Post }) {
             <article key={p.slug} className="rounded-[3px] bg-white shadow-[0_0_10px_rgba(0,0,0,0.15)]">
               <div className="px-5 pt-5 pb-4">
                 <h2 className="text-[17px] leading-[1.2] font-semibold text-navy">
-                  <Link href={`/${p.slug}/`} className="hover:underline">
+                  <Link prefetch={false} href={`/${p.slug}/`} className="hover:underline">
                     {p.title}
                   </Link>
                 </h2>
                 <p className="mt-3 line-clamp-3 text-[12px] leading-[1.6] text-[#444]">{p.excerpt}</p>
-                <Link href={`/${p.slug}/`} className="mt-3 inline-block text-[12px] font-bold text-navy uppercase hover:underline" aria-label={`Leer más: ${p.title}`}>
+                <Link prefetch={false} href={`/${p.slug}/`} className="mt-3 inline-block text-[12px] font-bold text-navy uppercase hover:underline" aria-label={`Leer más: ${p.title}`}>
                   Leer más »
                 </Link>
               </div>

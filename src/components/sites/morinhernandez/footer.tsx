@@ -10,17 +10,17 @@ export function Footer() {
         <nav aria-label="Legal">
           <ul className="flex flex-wrap justify-center gap-x-8 gap-y-1">
             <li>
-              <Link href="/aviso-legal/" className="hover:text-navy">
+              <Link prefetch={false} href="/aviso-legal/" className="hover:text-navy">
                 Aviso Legal
               </Link>
             </li>
             <li>
-              <Link href="/politica-de-privacidad/" className="hover:text-navy">
+              <Link prefetch={false} href="/politica-de-privacidad/" className="hover:text-navy">
                 Política de Privacidad
               </Link>
             </li>
             <li>
-              <Link href="/politica-de-cookies/" className="hover:text-navy">
+              <Link prefetch={false} href="/politica-de-cookies/" className="hover:text-navy">
                 Política de Cookies
               </Link>
             </li>

@@ -123,7 +123,7 @@ export function BlogBrowser({ children }: { children: ReactNode }) {
                     )}
                     <div className="flex flex-1 flex-col px-6 py-5">
                       <h2 className="text-[18px] leading-[1.25] font-semibold text-navy">
-                        <Link href={`/${it.s}/`} className="hover:underline">
+                        <Link prefetch={false} href={`/${it.s}/`} className="hover:underline">
                           {it.t}
                         </Link>
                       </h2>

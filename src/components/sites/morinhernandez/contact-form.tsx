@@ -55,7 +55,7 @@ export function ContactForm({ fields, submit }: { fields: Field[]; submit: strin
               <input type="checkbox" required={f.required} className="mt-0.5 size-5 accent-[var(--gold)]" />
               <span>
                 He leído y acepto la{" "}
-                <Link href="/politica-de-privacidad/" className="underline">
+                <Link prefetch={false} href="/politica-de-privacidad/" className="underline">
                   política de privacidad
                 </Link>
               </span>
