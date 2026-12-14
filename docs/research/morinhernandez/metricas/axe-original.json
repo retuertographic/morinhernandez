@@ -1,0 +1,231 @@
+{
+ "/": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "n": 3,
+   "help": "ARIA role should be appropriate for the element",
+   "ex": [
+    ".post-5902",
+    ".post-5901"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "n": 22,
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "ex": [
+    ".elementor-element-ad00000d > p",
+    ".elementor-element-5ce6846a > p"
+   ]
+  },
+  {
+   "id": "landmark-contentinfo-is-top-level",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Contentinfo landmark should not be contained in another landmark",
+   "ex": [
+    ".elementor-element-2f6e11d2"
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Document should not have more than one contentinfo landmark",
+   "ex": [
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "n": 2,
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "ex": [
+    ".elementor-element-66e761f5 > .elementor-nav-menu--main.elementor-nav-menu--layout-horizontal.e--pointer-underline",
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "n": 109,
+   "help": "All page content should be contained by landmarks",
+   "ex": [
+    ".elementor-element-847fc27",
+    ".wp-image-2584"
+   ]
+  }
+ ],
+ "/abogado-penalista-en-tenerife/": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "n": 5,
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "ex": [
+    ".elementor-element-5141808f > .elementor-size-sm.elementor-button.elementor-button-link > .elementor-button-content-wrapper > .elementor-button-text",
+    ".elementor-element-01efc69 > .elementor-heading-title.elementor-size-default"
+   ]
+  },
+  {
+   "id": "landmark-contentinfo-is-top-level",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Contentinfo landmark should not be contained in another landmark",
+   "ex": [
+    ".elementor-element-2f6e11d2"
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Document should not have more than one contentinfo landmark",
+   "ex": [
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "n": 2,
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "ex": [
+    ".elementor-element-66e761f5 > .elementor-nav-menu--main.elementor-nav-menu--layout-horizontal.e--pointer-underline",
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "n": 10,
+   "help": "All page content should be contained by landmarks",
+   "ex": [
+    ".elementor-element-5eb47c58",
+    ".elementor-element-76776f27"
+   ]
+  }
+ ],
+ "/blog/": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "n": 9,
+   "help": "ARIA role should be appropriate for the element",
+   "ex": [
+    ".post-5902",
+    ".post-5901"
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "n": 15,
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "ex": [
+    ".elementor-element-25ab3a65 > .elementor-size-sm.elementor-button.elementor-button-link > .elementor-button-content-wrapper > .elementor-button-text",
+    ".post-5902 > .elementor-post__card > .elementor-post__badge"
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Heading levels should only increase by one",
+   "ex": [
+    ".post-5902 > .elementor-post__card > .elementor-post__text > h3"
+   ]
+  },
+  {
+   "id": "landmark-contentinfo-is-top-level",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Contentinfo landmark should not be contained in another landmark",
+   "ex": [
+    ".elementor-element-2f6e11d2"
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Document should not have more than one contentinfo landmark",
+   "ex": [
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "n": 2,
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "ex": [
+    ".elementor-element-66e761f5 > .elementor-nav-menu--main.elementor-nav-menu--layout-horizontal.e--pointer-underline",
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "n": 29,
+   "help": "All page content should be contained by landmarks",
+   "ex": [
+    ".elementor-element-68e6532f",
+    ".wp-image-5914"
+   ]
+  }
+ ],
+ "/contacto/": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "n": 4,
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "ex": [
+    ".elementor-element-01efc69 > .elementor-heading-title.elementor-size-default",
+    "#e-n-menu-title-2651 > .e-n-menu-title-container.e-focus.e-link > .e-n-menu-title-text"
+   ]
+  },
+  {
+   "id": "landmark-contentinfo-is-top-level",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Contentinfo landmark should not be contained in another landmark",
+   "ex": [
+    ".elementor-element-2f6e11d2"
+   ]
+  },
+  {
+   "id": "landmark-no-duplicate-contentinfo",
+   "impact": "moderate",
+   "n": 1,
+   "help": "Document should not have more than one contentinfo landmark",
+   "ex": [
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "n": 2,
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "ex": [
+    ".elementor-element-66e761f5 > .elementor-nav-menu--main.elementor-nav-menu--layout-horizontal.e--pointer-underline",
+    ".elementor-4275"
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "n": 12,
+   "help": "All page content should be contained by landmarks",
+   "ex": [
+    ".elementor-element-531981ac",
+    ".elementor-element-4d854d48"
+   ]
+  }
+ ]
+}
