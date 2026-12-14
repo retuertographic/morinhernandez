@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 /*
  * STATIC_EXPORT=1 genera un sitio estático en ./out (GitHub Pages, lo usa .github/workflows/pages.yml).
  * NEXT_PUBLIC_BASE_PATH fija la subruta si no hay dominio propio (p. ej. "/cliente"); con dominio, vacío.
+ * Dominio propio: morin.retuertographicdesign.com (public/CNAME), así que en Pages va vacío.
  * Sin STATIC_EXPORT se compila como servidor Node standalone.
  *
  * Imágenes: src/lib/image-loader.ts solo añade la ruta base (next/image no la añade en el export).

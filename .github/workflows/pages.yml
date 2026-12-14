@@ -50,10 +50,11 @@ jobs:
         run: npm run build
         env:
           STATIC_EXPORT: "1"
-          # Vacía con dominio propio; "/<repo>" en <usuario>.github.io/<repo>/.
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # Dominio propio morin.retuertographicdesign.com (public/CNAME): la web se sirve en la raíz,
+          # así que la ruta base va vacía aunque Pages aún no tenga el dominio guardado.
+          NEXT_PUBLIC_BASE_PATH: ""
           # URL pública completa (canonical, sitemap, Open Graph, enlaces para compartir).
-          NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          NEXT_PUBLIC_SITE_URL: https://morin.retuertographicdesign.com
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
