@@ -7,7 +7,7 @@ import { WaIcon } from "@/components/sites/morinhernandez/wa-icon"
 import { messageFor } from "@/lib/novedades"
 import { FIRM, whatsappLink } from "@/lib/site"
 
-/** Novedad: barra fija en móvil con Llamar · WhatsApp (mensaje según la página) · Cita. */
+/** Novedad: barra fija en móvil con Llamar · WhatsApp (mensaje según la página) · Cita (abre el calendario). */
 export function MobileBar() {
   const pathname = usePathname()
   return (
@@ -31,7 +31,7 @@ export function MobileBar() {
         <WaIcon />
         WhatsApp
       </a>
-      <Link prefetch={false} href="/contacto/" className="flex min-h-14 flex-col items-center justify-center gap-0.5 bg-gold font-bold text-navy">
+      <Link prefetch={false} href="/contacto/#cita" data-cita className="flex min-h-14 flex-col items-center justify-center gap-0.5 bg-gold font-bold text-navy">
         <svg viewBox="0 0 24 24" className="size-5" aria-hidden="true">
           <path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
         </svg>

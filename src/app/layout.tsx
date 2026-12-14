@@ -5,6 +5,7 @@ import type { Metadata, Viewport } from "next"
 import { Lato, Playfair_Display, Roboto } from "next/font/google"
 
 import { firmSchema, JsonLd } from "@/components/json-ld"
+import { CitaModal } from "@/components/sites/morinhernandez/cita-modal"
 import { Footer } from "@/components/sites/morinhernandez/footer"
 import { Header } from "@/components/sites/morinhernandez/header"
 import { MobileBar } from "@/components/sites/morinhernandez/mobile-bar"
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Footer />
         <WhatsappFloat />
         <MobileBar />
+        <CitaModal />
         <JsonLd data={firmSchema} />
         {contrastCss && <style id="contrast-fix" dangerouslySetInnerHTML={{ __html: contrastCss }} />}
       </body>
